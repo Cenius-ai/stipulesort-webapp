@@ -1,0 +1,5 @@
+# StipuleSort has no third-party dependencies: it is one file that imports only
+# the Python standard library (argparse, os, sys, textwrap, dataclasses).
+#
+# Nothing to install. `pip install -r requirements.txt` is a harmless no-op, and
+# `sh install.sh` verifies the interpreter and the bundled data instead.

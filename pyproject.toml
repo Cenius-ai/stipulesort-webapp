@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stipulesort"
+version = "0.1.0"
+description = "Leaf-arrangement classifier with a bundled botanical key, taxon table and morphology glossary"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["botany", "leaf arrangement", "dichotomous key", "morphology", "cli"]
+dependencies = []
+
+[project.scripts]
+stipulesort = "stipulesort:main"
+
+[tool.setuptools]
+py-modules = ["stipulesort"]
+
+[tool.pytest.ini_options]
+testpaths = ["test_stipulesort.py"]
+addopts = "-q"
